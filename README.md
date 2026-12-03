@@ -125,22 +125,113 @@ Invalid Menu:
 Successful File Reading:
 ![File Reading](set1/p4/screenshots/p4_file_success.png)
 
+
 ======================================
 
-SET 2
+# SET 2
 
-------------
+---
 
-P5 - Student Information File System
+## P5 - Student Information File System
 
-------------
+This program manages student records using a text file.
+It allows users to add, display, search, and update student
+information. It uses file handling, input validation, and
+exception handling to save records permanently.
 
-P6 - Recursion Toolkit
+Activity Folder: [P5](set2/p5/)
 
-------------
+How to Run:
+`python set2/p5/p5_file_system.py`
 
-P7 - Student Management System with Classes
+Screenshots:
 
-------------
+Display Students:
+![P5 Display](set2/p5/screenshots/p5_display_students.png)
 
-P8 - Inheritance and Polymorphism
+Saved Records:
+![P5 Saved Records](set2/p5/screenshots/p5_saved_records.png)
+
+Search Student:
+![P5 Search](set2/p5/screenshots/p5_search.png)
+
+Update Student:
+![P5 Update](set2/p5/screenshots/p5_update.png)
+
+Reopen Program:
+![P5 Reopen](set2/p5/screenshots/p5_reopen.png)
+
+---
+
+## P6 - Recursion Toolkit
+
+This program demonstrates recursion using factorial,
+Fibonacci, sum of numbers, and recursive search.
+Each recursive function uses a base case and recursive
+calls to solve a problem.
+
+Activity Folder: [P6](set2/p6/)
+
+How to Run:
+`python set2/p6/p6_recursion.py`
+
+Screenshots:
+
+Factorial:
+![P6 Factorial](set2/p6/screenshots/p6_factorial.png)
+
+Fibonacci:
+![P6 Fibonacci](set2/p6/screenshots/p6_fibonacci.png)
+
+Sum of Numbers:
+![P6 Sum](set2/p6/screenshots/p6_sum.png)
+
+Recursive Search:
+![P6 Search](set2/p6/screenshots/p6_search.png)
+
+---
+
+## P7 - Student Management System with Classes
+
+This program demonstrates object-oriented programming
+using Student, Subject, and Section classes.
+It uses objects, methods, private attributes, grade
+validation, and student information updates.
+
+Activity Folder: [P7](set2/p7/)
+
+How to Run:
+`python set2/p7/p7_classes.py`
+
+Screenshots:
+
+Before Update:
+![P7 Before Update](set2/p7/screenshots/p7_before_update.png)
+
+Invalid Grade Validation:
+![P7 Invalid Grade](set2/p7/screenshots/p7_invalid_grade.png)
+
+After Update:
+![P7 After Update](set2/p7/screenshots/p7_after_update.png)
+
+---
+
+## P8 - Inheritance and Polymorphism
+
+This program demonstrates inheritance and polymorphism
+using a parent Person class and two child classes:
+Student and Teacher.
+
+Both child classes override the introduce() method.
+The program calls the same method on different objects
+to demonstrate polymorphism.
+
+Activity Folder: [P8](set2/p8/)
+
+How to Run:
+`python set2/p8/p8_inheritance.py`
+
+Screenshot:
+
+Program Output:
+![P8 Output](set2/p8/screenshots/p8_output.png)

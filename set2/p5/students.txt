@@ -1,0 +1,5 @@
+2026-001|Jessie Maralit|IV - BSIT - A|90.0
+2026-002|Nico Rubin|IV - BSIT - B|95.0
+2026-003|Jake Bernal|IV - BSIT - A|92.0
+2026-004|John Adolfo|IV - BSIT - A|94.0
+2026-005|Egie Dela Cruz|IV - BSIT - A|94.0
